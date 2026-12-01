@@ -7,6 +7,8 @@ https://tangentlab.github.io/playground/
 
 ## Experiments
 
+- [Quadrivium geometry](exp/quadrivium-geometry/README.md): An interactive notebook exploring circles, right triangles, and constant-area proportions.
+
 - [Operation Wildwood](exp/jungle-hunt/README.md): A retro pixel-art jungle commando adventure with hostile patrols, mysterious transmitters, wildlife, upgrades, and a looping Guidewire soundtrack.
 
 - [Ryan walk cycle](exp/ryan-walk-cycle/README.md): Blender scan rigging and an in-place walking animation.

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive geometry notebook exploring circles, right triangles, and proportion through the quadrivium.">
+<title>Geometry · The Quadrivium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./" aria-label="Geometry notebook home"><span class="brand-mark">◇</span> THE QUADRIVIUM</a><span class="edition">A NOTEBOOK OF FORMS</span><a class="playground" href="../../">Playground ↗</a></header>
+<main>
+<section class="intro"><div><p class="eyebrow">NUMBER, GIVEN SHAPE</p><h1>A little geometry.<br>A different way to see.</h1></div><p class="intro-copy">A circle, a triangle, a proportion. Explore the simple relationships that turn abstract numbers into a visible world.</p></section>
+<nav class="studies" aria-label="Choose a geometric study"><button class="selected" data-study="circle" aria-pressed="true"><span>◯</span> The circle</button><button data-study="triangle" aria-pressed="false"><span>△</span> The right triangle</button><button data-study="proportion" aria-pressed="false"><span>▱</span> Proportion</button></nav>
+<section class="workbench" aria-label="Interactive geometry study">
+<div class="drawing"><div class="canvas-label"><span id="drawing-label">A CIRCLE, BY DEGREES</span><span>INTERACTIVE STUDY</span></div><svg id="diagram" viewBox="0 0 640 460" role="img" aria-labelledby="svg-title svg-desc"><title id="svg-title">An inscribed polygon</title><desc id="svg-desc">A regular polygon inside a circle.</desc><defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#344345"/></pattern></defs><rect width="640" height="460" fill="url(#grid)"/><g id="geometry"></g></svg><div class="drawing-footer"><span><i></i> Change one thing. Notice what follows.</span><button id="reset">Reset study</button></div></div>
+<aside><p class="eyebrow" id="topic">THE CIRCLE</p><h2 id="heading">Many sides.<br>One continuous idea.</h2><p id="explanation">A regular polygon sits inside a circle. Add more sides and the straight edges begin to approach a curve. The circle is the limit this process points toward.</p><div class="control"><label for="parameter"><span id="control-label">Number of sides</span><output id="value" for="parameter">6</output></label><input id="parameter" type="range" min="3" max="60" value="6"><div class="range-ends"><span id="min-label">3 · TRIANGLE</span><span id="max-label">60 · ALMOST A CIRCLE</span></div></div><div class="result"><span id="result-label">POLYGON AREA / CIRCLE AREA</span><strong id="result">82.7<span>%</span></strong><p id="observation">The gaps get smaller. The radius stays the same.</p></div><p class="try"><span>TRY THIS</span> <span id="prompt">Start with three sides, then move slowly toward sixty. Where does the polygon begin to look like a circle?</span></p></aside>
+</section>
+<section class="context"><div><p class="eyebrow">FOUR WAYS OF UNDERSTANDING</p><h2>Everything is connected<br>by number.</h2></div><div><p>The quadrivium brings together arithmetic, geometry, music, and astronomy. Here, geometry is our starting point: number made visible through shape, measure, and proportion.</p><div class="disciplines"><span>Arithmetic <small>number</small></span><span class="active">Geometry <small>space</small></span><span>Music <small>ratio</small></span><span>Astronomy <small>motion</small></span></div></div></section>
+</main><footer><span>THE QUADRIVIUM / GEOMETRY NOTEBOOK</span><span>Made for curiosity. No ruler required.</span></footer>
+<script src="app.js"></script>
+</body></html>

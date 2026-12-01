@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#292137"/><stop offset="1" stop-color="#273c50"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#bcaed1" opacity=".24"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v300H0z"/>
+  <path fill="url(#dots)" d="M0 0h480v300H0z"/>
+  <g stroke="#ccbadf" stroke-width="2" stroke-linejoin="round">
+    <path d="m240 89 54 31-54 31-54-31z" fill="#645077"/>
+    <path d="m186 120 54 31v62l-54-31z" fill="#433a58"/>
+    <path d="m240 151 54-31v62l-54 31z" fill="#364b61"/>
+  </g>
+  <ellipse cx="240" cy="151" rx="99" ry="23" transform="rotate(-22 240 151)" stroke="#a3cfd5" stroke-width="2" stroke-dasharray="220 46 145 18"/>
+</svg>

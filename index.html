@@ -58,96 +58,16 @@
             <div class="container">
                 <h2>Experiments</h2>
                 <p class="section-intro">Pick one and dive in — each is a little playground.</p>
-                <div class="experiment-list">
-                    <a class="experiment-card" href="exp/jungle-hunt/">
-                        <div class="thumb"><img src="exp/jungle-hunt/screenshot.png" alt="Operation Wildwood pixel-art jungle commando game" width="900" height="600" loading="lazy"></div>
-                        <div class="card-text"><div class="title">Operation Wildwood</div><div class="subtitle">Silence the signal. Survive the jungle. Get out.</div></div>
-                    </a>
-                    <a class="experiment-card" href="exp/ryan-roam/">
-                        <div class="thumb"><img src="exp/ryan-roam/assets/garden.svg" alt="Ryan exploring a quiet sculpture garden" width="900" height="600" loading="lazy"></div>
-                        <div class="card-text">
-                            <div class="title">Ryan, out for a walk</div>
-                            <div class="subtitle">Walk around a 3D sculpture garden as Ryan</div>
-                        </div>
-                    </a>
-                    <a class="experiment-card" href="exp/regina-rpg/">
-                        <div class="thumb">
-                            <img src="media/thumbs/prairie-quest.png" alt="Prairie Quest artwork: a pixel-art Regina town with Wascana Lake, the Legislature, an adventurer and a giant goose" width="1536" height="1024" loading="lazy">
-                        </div>
-                        <div class="card-text">
-                            <div class="title">Prairie Quest</div>
-                            <div class="subtitle">Explore Regina, step inside five creative studios</div>
-                        </div>
-                    </a>
-                    <a class="experiment-card" href="exp/exp1/">
-                        <div class="thumb">
-                            <img src="media/thumbs/cube-demo.png" alt="Cube Demo preview" loading="lazy">
-                        </div>
-                        <div class="card-text">
-                            <div class="title">Cube Demo</div>
-                            <div class="subtitle">Interactive WebGL cube</div>
-                        </div>
-                    </a>
-                    <a class="experiment-card" href="exp/exp3/">
-                        <div class="thumb">
-                            <img src="media/thumbs/swarming-particles.png" alt="Swarming Particles preview" loading="lazy">
-                        </div>
-                        <div class="card-text">
-                            <div class="title">Swarming Particles</div>
-                            <div class="subtitle">Flowing particle field</div>
-                        </div>
-                    </a>
-                    <a class="experiment-card" href="exp/aframe/">
-                        <div class="thumb">
-                            <img src="media/thumbs/aframe-vr-clicking-demo.png" alt="A-Frame VR clicking demo preview" loading="lazy">
-                        </div>
-                        <div class="card-text">
-                            <div class="title">A-Frame VR clicking demo</div>
-                            <div class="subtitle">3D scene demo</div>
-                        </div>
-                    </a>
-                    <!-- <a class="experiment-card" href="exp/me/">
-                        <div class="thumb thumb-me"></div>
-                        <div class="card-text">
-                            <div class="title">Me</div>
-                            <div class="subtitle">Personal A-Frame scene</div>
-                        </div>
-                    </a> -->
-                    <a class="experiment-card" href="exp/music-vis/">
-                        <div class="thumb">
-                            <img src="media/thumbs/music-visualizer.png" alt="Music Visualizer preview" loading="lazy">
-                        </div>
-                        <div class="card-text">
-                            <div class="title">Music Visualizer</div>
-                            <div class="subtitle">Audio-reactive moire + particles</div>
-                        </div>
-                    </a>
-                    <a class="experiment-card" href="exp/bubbles/">
-                        <div class="thumb">
-                            <img src="media/thumbs/bubble-popping.png" alt="Bubble Popping preview" loading="lazy">
-                        </div>
-                        <div class="card-text">
-                            <div class="title">Bubble Popping</div>
-                            <div class="subtitle">random bubble popping game</div>
-                        </div>
-                    </a>
-                    <a class="experiment-card" href="exp/gaussian-splat/">
-                        <div class="thumb">
-                            <img src="media/thumbs/gaussian-splat-data-lab.png" alt="Gaussian Splat Data Lab preview" loading="lazy">
-                        </div>
-                        <div class="card-text">
-                            <div class="title">Gaussian Splat Data Lab</div>
-                            <div class="subtitle">Synthetic splat generator and preview</div>
-                        </div>
-                    </a>
-                    <a class="experiment-card" href="exp/regina-open-data/">
-                        <div class="thumb thumb-regina-data"></div>
-                        <div class="card-text">
-                            <div class="title">Regina Civic Pulse</div>
-                            <div class="subtitle">OpenData parks and pathways as live visuals</div>
-                        </div>
-                    </a>
+                <div class="catalog-sort">
+                    <label for="experiment-sort">Sort by</label>
+                    <select id="experiment-sort" disabled>
+                        <option value="newest">Newest first</option>
+                        <option value="alphabetical">Alphabetical (A–Z)</option>
+                    </select>
                 </div>
+                <div class="experiment-list"></div>
+                <p id="catalog-status" role="status"></p>
+                <noscript>Enable JavaScript to view the experiments.</noscript>
             </div>
         </section>
         <section class="section footer-section">
@@ -162,6 +82,7 @@
     </main>
 
 
+<script type="module" src="js/catalog.js"></script>
 <script src="js/background.js"></script>
 <script type="module" src="js/frontpage.js"></script>
 

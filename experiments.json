@@ -1,0 +1,216 @@
+[
+  {
+    "title": "Operation Wildwood",
+    "description": "Silence the signal. Survive the jungle. Get out.",
+    "url": "exp/jungle-hunt/",
+    "added": "2026-10-29",
+    "visible": true,
+    "image": {
+      "src": "exp/jungle-hunt/screenshot.png",
+      "alt": "Operation Wildwood pixel-art jungle commando game",
+      "width": "900",
+      "height": "600"
+    }
+  },
+  {
+    "title": "Ryan, out for a walk",
+    "description": "Walk around a 3D sculpture garden as Ryan",
+    "url": "exp/ryan-roam/",
+    "added": "2026-09-23",
+    "visible": true,
+    "image": {
+      "src": "exp/ryan-roam/assets/garden.svg",
+      "alt": "Ryan exploring a quiet sculpture garden",
+      "width": "900",
+      "height": "600"
+    }
+  },
+  {
+    "title": "Prairie Quest",
+    "description": "Explore Regina, step inside five creative studios",
+    "url": "exp/regina-rpg/",
+    "added": "2026-09-08",
+    "visible": true,
+    "image": {
+      "src": "media/thumbs/prairie-quest.png",
+      "alt": "Prairie Quest artwork: a pixel-art Regina town with Wascana Lake, the Legislature, an adventurer and a giant goose",
+      "width": "1536",
+      "height": "1024"
+    }
+  },
+  {
+    "title": "Cube Demo",
+    "description": "Interactive WebGL cube",
+    "url": "exp/exp1/",
+    "added": "2025-07-12",
+    "visible": true,
+    "image": {
+      "src": "media/thumbs/cube-demo.png",
+      "alt": "Cube Demo preview"
+    }
+  },
+  {
+    "title": "Swarming Particles",
+    "description": "Flowing particle field",
+    "url": "exp/exp3/",
+    "added": "2025-07-12",
+    "visible": true,
+    "image": {
+      "src": "media/thumbs/swarming-particles.png",
+      "alt": "Swarming Particles preview"
+    }
+  },
+  {
+    "title": "A-Frame VR clicking demo",
+    "description": "3D scene demo",
+    "url": "exp/aframe/",
+    "added": "2025-12-14",
+    "visible": true,
+    "image": {
+      "src": "media/thumbs/aframe-vr-clicking-demo.png",
+      "alt": "A-Frame VR clicking demo preview"
+    }
+  },
+  {
+    "title": "Me",
+    "description": "Personal A-Frame scene",
+    "url": "exp/me/",
+    "added": "2025-12-14",
+    "visible": true
+  },
+  {
+    "title": "Music Visualizer",
+    "description": "Audio-reactive moire + particles",
+    "url": "exp/music-vis/",
+    "added": "2026-02-06",
+    "visible": true,
+    "image": {
+      "src": "media/thumbs/music-visualizer.png",
+      "alt": "Music Visualizer preview"
+    }
+  },
+  {
+    "title": "Bubble Popping",
+    "description": "random bubble popping game",
+    "url": "exp/bubbles/",
+    "added": "2026-05-19",
+    "visible": true,
+    "image": {
+      "src": "media/thumbs/bubble-popping.png",
+      "alt": "Bubble Popping preview"
+    }
+  },
+  {
+    "title": "Gaussian Splat Data Lab",
+    "description": "Synthetic splat generator and preview",
+    "url": "exp/gaussian-splat/",
+    "added": "2026-06-26",
+    "visible": true,
+    "image": {
+      "src": "media/thumbs/gaussian-splat-data-lab.png",
+      "alt": "Gaussian Splat Data Lab preview"
+    }
+  },
+  {
+    "title": "Regina Civic Pulse",
+    "description": "OpenData parks and pathways as live visuals",
+    "url": "exp/regina-open-data/",
+    "added": "2026-07-02",
+    "visible": true
+  },
+  {
+    "title": "Ryan Hill in 3D",
+    "description": "Archived Three.js experiment with animated lettering.",
+    "url": "exp/_archive/exp2/",
+    "added": "2026-02-04",
+    "visible": true
+  },
+  {
+    "title": "AR Mode",
+    "description": "View an A-Frame scene in augmented reality.",
+    "url": "exp/ar/",
+    "added": "2026-02-04",
+    "visible": false
+  },
+  {
+    "title": "Audio Track Review",
+    "description": "Load an audio file for playback and analysis.",
+    "url": "exp/audio_review/",
+    "added": "2026-02-03",
+    "visible": true
+  },
+  {
+    "title": "Guidewire Sound Atlas",
+    "description": "Explore Guidewire’s Bandcamp releases as a 3D network of shared tags.",
+    "url": "exp/bandcamp-network/",
+    "added": "2026-10-15",
+    "visible": true
+  },
+  {
+    "title": "3D Model Hotspots",
+    "description": "Explore a 3D model with interactive hotspots.",
+    "url": "exp/exp4/",
+    "added": "2026-02-03",
+    "visible": true
+  },
+  {
+    "title": "iFrame Playground",
+    "description": "Enter a URL to load a page inside a frame.",
+    "url": "exp/exp5/",
+    "added": "2026-02-03",
+    "visible": false
+  },
+  {
+    "title": "ISOmetric madness",
+    "description": "An isometric Unity Web Player experiment.",
+    "url": "exp/iso/",
+    "added": "2026-02-03",
+    "visible": true
+  },
+  {
+    "title": "San Francisco City Map",
+    "description": "Explore a map of San Francisco.",
+    "url": "exp/map/",
+    "added": "2026-02-03",
+    "visible": true
+  },
+  {
+    "title": "Mask Jam",
+    "description": "Explore an A-Frame mask scene.",
+    "url": "exp/mask/",
+    "added": "2026-02-28",
+    "visible": false
+  },
+  {
+    "title": "Quadrivium Geometry",
+    "description": "Explore circles, right triangles, and constant-area proportions.",
+    "url": "exp/quadrivium-geometry/",
+    "added": "2026-12-01",
+    "visible": true
+  },
+  {
+    "title": "Ryan Walk Cycle",
+    "description": "Watch a looping walk animation made from Ryan’s 3D scan.",
+    "url": "exp/ryan-walk-cycle/ryan_walk_refined.mp4",
+    "added": "2026-09-23",
+    "visible": false,
+    "image": {
+      "src": "exp/ryan-walk-cycle/preview.png",
+      "alt": "Rendered preview of Ryan’s walk cycle"
+    }
+  },
+  {
+    "title": "Slideshow Demo",
+    "description": "Browse an experimental slideshow.",
+    "url": "exp/slideshow/",
+    "added": "2026-03-01",
+    "visible": false
+  },
+  {
+    "title": "Three.js Spinning Cube",
+    "description": "Watch a green cube rotate in a minimal Three.js scene.",
+    "url": "exp/three/",
+    "added": "2026-02-26",
+    "visible": false
+  }
+]

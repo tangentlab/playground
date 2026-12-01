@@ -331,3 +331,54 @@ main.page {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.scene-control {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem clamp(1rem, 4vw, 4rem) 0;
+  font-size: .9rem;
+}
+.scene-control select {
+  color-scheme: dark;
+  color: #f4efff;
+  background: #272333;
+  border: 1px solid #665a79;
+  border-radius: 2rem;
+  padding: .55rem .8rem;
+  font: inherit;
+}
+.layer-3::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(117deg, transparent 0 62px, #d2b0ff20 66px, transparent 84px);
+  mask-image: linear-gradient(135deg, transparent 18%, black 45%, transparent 74%);
+}
+.layer-3 { filter: none; }
+body[data-scene="orbit"] { background: #170f19; }
+body[data-scene="orbit"] .layer-1 {
+  background: radial-gradient(ellipse at 65% 33%, #a6473077, transparent 46%);
+}
+body[data-scene="orbit"] .layer-2 {
+  filter: none;
+  background: repeating-radial-gradient(ellipse at 73% 40%, transparent 0 69px, #f5ad734d 70px, transparent 72px 96px);
+}
+body[data-scene="orbit"] .layer-3 {
+  background: radial-gradient(circle at 29% 44%, #ffc68f 0, #a65d47 2%, #321d30 4%, transparent 4.1%);
+}
+body[data-scene="tide"] { background: #062429; }
+body[data-scene="tide"] .layer-1 {
+  background: radial-gradient(ellipse at 25% 50%, #197b7f, transparent 48%);
+}
+body[data-scene="tide"] .layer-2,
+body[data-scene="tide"] .layer-3 {
+  filter: none;
+  background: repeating-radial-gradient(ellipse at 15% 125%, transparent 0 24px, #9cffe135 25px, transparent 27px 42px);
+}
+body[data-scene="tide"] .layer-3 { background-position: 36vw -8vh; }
+body:is([data-scene="orbit"], [data-scene="tide"]) .layer-3::after { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .parallax-layer { transform: none !important; }
+}

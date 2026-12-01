@@ -35,6 +35,14 @@
         <div class="parallax-layer layer-3" data-depth="0.24"></div>
     </div>
     <main class="page">
+        <div class="scene-control">
+            <label for="scene">Background</label>
+            <select id="scene">
+                <option value="aurora">Aurora</option>
+                <option value="orbit">Orbital rings</option>
+                <option value="tide">Tidal lines</option>
+            </select>
+        </div>
         <section class="hero section">
             <div class="hero-card">
                 <div class="hero-model">
@@ -154,6 +162,7 @@
     </main>
 
 
+<script src="js/background.js"></script>
 <script type="module" src="js/frontpage.js"></script>
 
 </body>

@@ -5,6 +5,8 @@ Experiment in web based vibe coding
 https://tangentlab.github.io/playground/
 
 
+Use the Background menu on the front page to choose a scene. Your browser remembers the selection for your next visit.
+
 ## Experiments
 
 - [Quadrivium geometry](exp/quadrivium-geometry/README.md): An interactive notebook exploring circles, right triangles, and constant-area proportions.

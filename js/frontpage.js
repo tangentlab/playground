@@ -1,7 +1,6 @@
 import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 
-const layers = Array.from(document.querySelectorAll(".parallax-layer"));
 const canvas = document.getElementById("particle-canvas");
 const ctx = canvas.getContext("2d");
 const floatingCards = Array.from(
@@ -43,11 +42,6 @@ function drawParticles(scrollDelta) {
 function updateParallax() {
   const scrollY = window.scrollY;
   const delta = scrollY - lastScrollY;
-  layers.forEach((layer) => {
-    const depth = Number(layer.dataset.depth || 0.1);
-    const translateY = scrollY * depth;
-    layer.style.transform = `translate3d(0, ${translateY}px, 0)`;
-  });
   floatingCards.forEach((card) => {
     const randX = Number(card.dataset.randX || 0);
     const randY = Number(card.dataset.randY || 0);

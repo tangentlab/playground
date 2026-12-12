@@ -15,6 +15,8 @@ To preview locally, run `python3 -m http.server 8000` from the repository root a
 
 ## Experiments
 
+- [Aeon](exp/aeon/README.md) explores evolution from amoeba to godhood in six playable Three.js landscapes.
+
 - [Quadrivium geometry](exp/quadrivium-geometry/README.md): An interactive notebook exploring circles, right triangles, and constant-area proportions.
 
 - [Operation Wildwood](exp/jungle-hunt/README.md): A retro pixel-art jungle commando adventure with hostile patrols, mysterious transmitters, wildlife, upgrades, and a looping Guidewire soundtrack.

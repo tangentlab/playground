@@ -1,5 +1,12 @@
 [
   {
+    "title": "Aeon",
+    "description": "Evolve from a luminous amoeba to a living galaxy and the God of Dawn in a Three.js survival adventure.",
+    "url": "exp/aeon/",
+    "added": "2026-12-12",
+    "visible": true
+  },
+  {
     "title": "Operation Wildwood",
     "description": "Silence the signal. Survive the jungle. Get out.",
     "url": "exp/jungle-hunt/",

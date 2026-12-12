@@ -1,0 +1,38 @@
+<!doctype html>
+<meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aeon · The First Tide</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#01161e;color:ivory;font:16px Georgia;overflow:hidden;user-select:none}
+canvas{z-index:0!important}#veil{z-index:1!important}header,aside,footer,nav,#toast,#guide{z-index:2}canvas,#veil{position:fixed;inset:0;z-index:-2}#veil{pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 44%,transparent 40%,#00101688 100%),linear-gradient(#00141d94,transparent 20%,transparent 73%,#000d15db)}
+header,aside,footer,nav,#toast,#guide{position:absolute;text-shadow:0 2px 6px #001419}
+header{top:32px;left:3%;display:flex;align-items:center;gap:16px}
+svg{width:68px;color:#ffe5a7;filter:drop-shadow(0 2px 6px black)}
+label,small,button,nav{font:11px Arial;letter-spacing:2.6px;text-transform:uppercase;color:#f3dbab}
+label{font:17px Georgia;letter-spacing:3px;color:ivory}
+meter{display:none}i{display:block;width:min(19vw,260px);height:9px;background:#081d21;border:1px solid #ceb78396;margin:7px 0;transform:skewX(-24deg);padding:1px}
+i+i{width:min(15vw,210px);height:7px}b{display:block;background:linear-gradient(90deg,#943432,#ff7964);height:100%}#energy{background:linear-gradient(90deg,#269788,#86efcf)}
+aside{right:3%;top:40px;display:flex;align-items:center;gap:16px;font-size:22px}
+button{background:#061d2380;border:1px solid #ecd59c99;color:ivory;cursor:pointer;padding:14px}button:hover{background:#47605b}
+#pause{border-radius:50%;width:44px;height:44px;letter-spacing:0;font:bold 16px Arial;padding:0;margin-left:10px}
+#gem{width:13px;height:21px;background:linear-gradient(105deg,#fff8bf 50%,#ffb541 51%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 12px gold}
+nav,#guide,#toast{left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap}
+nav{top:36px;width:23%;font:14px Georgia;display:flex;justify-content:space-around;border-bottom:1px solid #edd19488;padding-bottom:9px}
+nav:after{content:"◆";position:absolute;bottom:-9px;background:#153539;border-radius:50%;letter-spacing:0}
+footer{bottom:6%;left:4%}h1{font-weight:400;font-size:clamp(30px,3.4vw,60px);margin:8px 0;letter-spacing:-1px}
+#goal{color:#e6ece6;font:14px Arial;letter-spacing:.4px}
+#guide{bottom:6%;display:flex;gap:20px;font:13px Arial;left:63%}
+kbd{border:1px solid #fff8;border-radius:5px;padding:5px 8px;margin-right:6px;background:#00101666;font:12px Arial}
+#toast{top:19%;font-size:25px;color:#ffe6ad}
+dialog{background:#061c23ed;border:1px solid #b79e69;text-align:center;color:ivory;padding:40px;max-width:min(450px,95%);line-height:1.6}dialog::backdrop{background:#00101680;backdrop-filter:blur(6px)}
+@media(max-width:950px){#guide{left:50%;bottom:4%;gap:9px}footer{bottom:12%}nav,aside small{display:none}svg{width:48px}}
+</style>
+<div id="veil"></div>
+<header><svg viewBox="0 0 80 80" fill="#05262d" stroke="currentColor"><circle cx="40" cy="40" r="34"/><circle cx="40" cy="40" r="30"/><path d="M40 1Q42 21 54 29T40 69Q56 49 40 38Q24 49 40 69Q2 43 26 29T40 1Z"/><path d="M1 40Q40 29 40 1Q40 29 79 40Q40 51 40 79Q40 51 1 40" fill="none"/><circle cx="40" cy="40" r="5" fill="currentColor"/></svg>
+<div><label id="form"></label><i><b id="hp"></b></i><i><b id="energy"></b></i></div></header>
+<nav id="compass"></nav>
+<aside><div id="gem"></div><span id="count"></span><small>Essence</small><button id="pause" aria-label="Pause">Ⅱ</button></aside>
+<footer><small id="age"></small><h1 id="place"></h1><div id="goal"></div></footer>
+<div id="guide"><span><kbd>WASD</kbd> Move</span><span><kbd>Drag</kbd> Look</span><span><kbd>Click</kbd> Pulse</span><span><kbd>Space</kbd> Dodge</span></div>
+<div id="toast"></div>
+<dialog><small>A E O N　◇　Pause</small><h1>Stillness</h1><p>Seek golden sparks and defeat red hunters to evolve. Pulse close to a hunter. Dodge when it flares. Both actions cost stamina.</p><p>Death leaves your essence where you fell. Recover it before dying again.</p><button id="resume">Resume</button></dialog>
+<script type=module src="game.js"></script>

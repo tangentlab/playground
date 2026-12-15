@@ -13,9 +13,13 @@ Edit [experiments.json](experiments.json) to add or update cards. Each entry has
 
 To preview locally, run `python3 -m http.server 8000` from the repository root and open [the front page](http://localhost:8000/).
 
+## Google Analytics
+
+Every page loads [js/analytics.js](js/analytics.js), which configures GA4 for the playground. Include `<script async src="../../js/analytics.js"></script>` in the head of each new `exp/<name>/index.html`. Adjust the relative path for deeper folders. Local previews also load the tag.
+
 ## Experiments
 
-- [Aeon](exp/aeon/README.md) explores evolution from amoeba to godhood in six playable Three.js landscapes.
+- [Aeon](exp/aeon/README.md) explores evolution from amoeba to godhood across one connected Three.js world with six regions and an interactive map.
 
 - [Quadrivium geometry](exp/quadrivium-geometry/README.md): An interactive notebook exploring circles, right triangles, and constant-area proportions.
 

@@ -1,5 +1,6 @@
 <!doctype html>
 <meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="../../js/analytics.js"></script>
 <title>Aeon · The First Tide</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#01161e;color:ivory;font:16px Georgia;overflow:hidden;user-select:none}
@@ -25,14 +26,57 @@ kbd{border:1px solid #fff8;border-radius:5px;padding:5px 8px;margin-right:6px;ba
 #toast{top:19%;font-size:25px;color:#ffe6ad}
 dialog{background:#061c23ed;border:1px solid #b79e69;text-align:center;color:ivory;padding:40px;max-width:min(450px,95%);line-height:1.6}dialog::backdrop{background:#00101680;backdrop-filter:blur(6px)}
 @media(max-width:950px){#guide{left:50%;bottom:4%;gap:9px}footer{bottom:12%}nav,aside small{display:none}svg{width:48px}}
+
+#mapButton{position:absolute;right:3%;top:103px;z-index:3;border-radius:6px;padding:10px 14px}
+#atlas{width:min(94vw,104vh,1050px);max-width:96vw;padding:15px 22px;border:1px solid #ae945d;background:#061920}
+#chart{position:static;width:100%;height:auto;cursor:crosshair;display:block;border:1px solid #caa974}
+#atlas .row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:6px 0}
+#atlas button{padding:9px 12px}
+#atlas strong{font:26px Georgia}
+#atlas p{font:13px Arial;color:#d0dbd6;margin:10px 0}
+#bearing{position:absolute;top:14%;width:100%;pointer-events:none;z-index:2;text-align:center;color:#ffedbf;text-shadow:0 1px 4px black}
+#travel:disabled{opacity:.4;cursor:default}
+
+#rank{font:12px Arial;letter-spacing:1px;color:#f8e2af}
+#size,#haul{font:12px Arial;letter-spacing:.5px;color:#b4eee9;margin-top:5px}
+#haul{opacity:0;color:#ffe8ab;position:absolute}
+#rank.ready{color:#fff4be;text-shadow:0 0 8px #ffb441}
+#rest{position:absolute;z-index:3;bottom:15%;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#081212e8 19% 81%,transparent);padding:14px 44px;border-width:1px 0;border-image:linear-gradient(90deg,transparent,#dfc08a,transparent) 1}
+#sanctuary{width:440px;background:radial-gradient(ellipse at top,#363328,#10191a 50%,#080f12);padding:30px}
+#sanctuary h1{font-size:34px}
+#sanctuary p{color:#ded6c3;font-size:15px}
+#traits button{display:flex;width:100%;justify-content:space-between;margin:8px 0;letter-spacing:1px}
+#traits button:disabled{opacity:.58;cursor:default}
+#traits span{color:#f5cd83}
+#leave{margin-top:14px}
 </style>
 <div id="veil"></div>
 <header><svg viewBox="0 0 80 80" fill="#05262d" stroke="currentColor"><circle cx="40" cy="40" r="34"/><circle cx="40" cy="40" r="30"/><path d="M40 1Q42 21 54 29T40 69Q56 49 40 38Q24 49 40 69Q2 43 26 29T40 1Z"/><path d="M1 40Q40 29 40 1Q40 29 79 40Q40 51 40 79Q40 51 1 40" fill="none"/><circle cx="40" cy="40" r="5" fill="currentColor"/></svg>
-<div><label id="form"></label><i><b id="hp"></b></i><i><b id="energy"></b></i></div></header>
+<div><label id="form"></label><i><b id="hp"></b></i><i><b id="energy"></b></i><div id="rank"></div><div id="size"></div><div id="haul"></div></div></header>
 <nav id="compass"></nav>
 <aside><div id="gem"></div><span id="count"></span><small>Essence</small><button id="pause" aria-label="Pause">Ⅱ</button></aside>
 <footer><small id="age"></small><h1 id="place"></h1><div id="goal"></div></footer>
 <div id="guide"><span><kbd>WASD</kbd> Move</span><span><kbd>Drag</kbd> Look</span><span><kbd>Click</kbd> Pulse</span><span><kbd>Space</kbd> Dodge</span></div>
 <div id="toast"></div>
-<dialog><small>A E O N　◇　Pause</small><h1>Stillness</h1><p>Seek golden sparks and defeat red hunters to evolve. Pulse close to a hunter. Dodge when it flares. Both actions cost stamina.</p><p>Death leaves your essence where you fell. Recover it before dying again.</p><button id="resume">Resume</button></dialog>
-<script type=module src="game.js"></script>
+<dialog><small>A E O N　◇　Pause</small><h1>Stillness</h1><p>Roll over smaller objects to grow. At 3× size you can absorb hunters. Seek golden sparks and defeat red hunters to evolve. Pulse close to a hunter. Dodge when it flares. Both actions cost stamina.</p><p>Rest at a golden gate with E to spend XP on levels. Death drops unspent XP and essence. Recover both before dying again.</p><button id="resume">Resume</button></dialog>
+<button id="rest" hidden>E　 Rest at gate</button>
+<dialog id="sanctuary" aria-labelledby="gateTitle">
+<small id="gateName"></small><h1 id="gateTitle">Rest at the gate</h1>
+<p>Rest restores health and stamina. Hunters return to their haunts.</p>
+<small id="balance"></small>
+<p id="result" aria-live="polite"></p>
+<div id="traits">
+<button data-stat="vitality">Vitality <span></span></button>
+<button data-stat="stamina">Stamina <span></span></button>
+<button data-stat="power">Pulse power <span></span></button>
+</div>
+<button id="leave">Leave gate</button>
+</dialog>
+<button id="mapButton">M　Map</button><div id="bearing"></div>
+<dialog id="atlas" aria-label="World map">
+<div class="row"><strong>World map</strong><small id="discovered"></small><button id="back">Close　M</button></div>
+<canvas id="chart" width="1152" height="768"></canvas>
+<p>↑ North　 <span style="color:#76fff9">▲ You</span>　 <span style="color:#ffdb78">• Essence</span>　 <span style="color:#ff7865">● Hunter</span>　 ◎ Discovered gate　 ○ Unvisited gate　 ◆ Lost XP and essence</p>
+<div class="row"><span id="destination">Select a location to set a waypoint</span><div><button id="clear">Clear</button> <button id="travel" disabled>Travel</button></div></div>
+</dialog>
+<script type=module src="game.js?v=growth"></script>

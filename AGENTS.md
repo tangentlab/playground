@@ -1,6 +1,10 @@
 # Project instructions
 
 - Put each experiment in its own `exp/<descriptive-name>/` folder.
+- Include the shared Google Analytics script in the head of every new
+  experiment HTML page. For `exp/<name>/index.html`, use
+  `<script async src="../../js/analytics.js"></script>`. Adjust the relative
+  path for nested pages and omit any separate inline Google tag.
 - Keep experiments self-contained. Avoid shared infrastructure until
   multiple experiments need it.
 - Follow existing conventions within an experiment.
@@ -20,5 +24,7 @@
 ## Validation
 
 - Run checks appropriate to the change.
+- Verify each new experiment page loads the repository's `js/analytics.js`
+  exactly once and that the relative path resolves correctly.
 - For UI changes, inspect the result in a browser when possible.
 - Report what was verified and anything that could not be verified.
